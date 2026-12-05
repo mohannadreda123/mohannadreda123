@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="header" />
+<img src="header.svg" width="100%" alt="header" />
 
 <br/>
 
@@ -20,19 +20,19 @@
 <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/EMAIL-13FF5C?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
 <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/PORTFOLIO-FACC15?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
-<img src="assets/terminal.svg" width="85%" alt="terminal" />
+<img src="terminal.svg" width="85%" alt="terminal" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
-<img src="assets/orbit.svg" width="85%" alt="tech universe" />
+<img src="orbit.svg" width="85%" alt="tech universe" />
 
 <br/>
 
-<sub>🪐 Every planet is a technology I orbit around. Edit the labels inside <code>assets/orbit.svg</code>.</sub>
+<sub>🪐 Every planet is a technology I orbit around. Edit the labels inside <code>orbit.svg</code>.</sub>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 </div>
 
@@ -79,10 +79,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=synthwave&hide_border=true&bg_color=0a0e1a" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=synthwave&hide_border=true&bg_color=0a0e1a" alt="languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohannadreda123&show_icons=true&theme=synthwave&hide_border=true&bg_color=0a0e1a" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohannadreda123&layout=compact&theme=synthwave&hide_border=true&bg_color=0a0e1a" alt="languages" />
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=synthwave&hide_border=true&background=0a0e1a" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=mohannadreda123&theme=synthwave&hide_border=true&background=0a0e1a" alt="streak" />
 
 </div>
 
@@ -111,6 +111,6 @@
 
 <div align="center">
 
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<img src="footer.svg" width="100%" alt="footer" />
 
 </div>
