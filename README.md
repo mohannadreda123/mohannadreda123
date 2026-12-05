@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="header.svg" width="100%" alt="header" />
+<img src="header1.svg" width="100%" alt="header1" />
 
 <br/>
 
@@ -23,11 +23,11 @@
 
 <img src="divider.svg" width="100%" alt="" />
 
-<img src="terminal.svg" width="85%" alt="terminal" />
+<img src="terminal1.svg" width="85%" alt="terminal" />
 
 <img src="divider.svg" width="100%" alt="" />
 
-<img src="orbit.svg" width="85%" alt="tech universe" />
+<img src="orbit1.svg" width="85%" alt="tech universe" />
 
 <br/>
 
