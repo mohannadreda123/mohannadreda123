@@ -1,160 +1,116 @@
 <!--
   ============================================================
-  الملف ده لازم يتحط في ريبو اسمه نفس اسم حسابك بالظبط:  USERNAME/USERNAME
-  (خليه Public وضيف README.md جواه)
-  غيّر كلمة USERNAME في كل الملف (Ctrl+H) باسم حسابك.
+  إزاي تستخدمه:
+  1) اعمل ريبو Public اسمه نفس اسم حسابك بالظبط (USERNAME/USERNAME)
+  2) ارفع README.md + فولدر assets بالكامل (فيه 5 ملفات SVG)
+  3) غيّر USERNAME في الملف ده، وغيّر "YOUR NAME" وباقي النصوص
+     جوه ملفات الـ SVG (افتحها بأي محرر نصوص وابحث عن النص)
   ============================================================
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Your%20Name&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Problem%20Solver%20%7C%20Lifelong%20Learner&descSize=18&descAlignY=60" width="100%" alt="header" />
-
-<!-- النص المتحرك: غيّر الجمل بعد lines= (المسافة = + والفصل بـ ;) -->
-<a href="https://github.com/USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Your+Name+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;I+turn+coffee+into+code+%E2%98%95;Open+to+collaborations+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=8B5CF6&labelColor=1e1e2e&label=PROFILE+VIEWS" alt="views" />
-<a href="https://github.com/USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/USERNAME?style=for-the-badge&logo=github&color=06B6D4&labelColor=1e1e2e" alt="followers" /></a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```js
-const me = {
-  name: "Your Name",
-  role: "Full-Stack Developer",
-  location: "Egypt 🇪🇬",
-  currentlyBuilding: "An awesome project",
-  currentlyLearning: ["Rust", "System Design", "AI/ML"],
-  askMeAbout: ["Web Development", "APIs", "Clean Code"],
-  funFact: "I debug with console.log and I'm not ashamed 😅",
-};
-```
-
-- 🔭 I'm currently working on **Project Name**
-- 🌱 I'm currently learning **Technology**
-- 👯 I'm looking to collaborate on **Open Source Projects**
-- 💬 Ask me about **JavaScript, Python, APIs**
-- ⚡ Fun fact: **Write something fun here**
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,php,html,css&theme=dark" alt="languages" />
-
-**Frameworks & Libraries**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,flask,tailwind,bootstrap&theme=dark" alt="frameworks" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,docker,git,github,linux,vscode,figma&theme=dark" alt="tools" />
-
-</div>
-
-<!-- الأيقونات من https://skillicons.dev  - غيّر الأسماء اللي بعد i= وافصل بفاصلة -->
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="top languages" />
+<img src="assets/header.svg" width="100%" alt="header" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
+<a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-00F5FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+<a href="https://twitter.com/USERNAME"><img src="https://img.shields.io/badge/X-A855F7?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/TELEGRAM-FF3D9A?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/EMAIL-13FF5C?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
+<a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/PORTFOLIO-FACC15?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/terminal.svg" width="85%" alt="terminal" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/orbit.svg" width="85%" alt="tech universe" />
+
+<br/>
+
+<sub>🪐 Every planet is a technology I orbit around. Edit the labels inside <code>assets/orbit.svg</code>.</sub>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 </div>
 
----
+## 🧬 Mission Log
 
-## 🏆 Trophies
+<details open>
+<summary><b>🚀 Current mission</b></summary>
+
+<br/>
+
+```text
+        /\
+       /  \         MISSION     : Build something people love
+      /----\        STATUS      : ████████░░  80%
+     /| () |\       FUEL        : Coffee ☕ x 3
+    / |    | \      CREW        : Just me (and Stack Overflow)
+   /__|____|__\     NEXT STOP   : Open source contribution
+      /_||_\
+       (  )
+      ( || )
+     (  ||  )
+      ~~~~~~
+```
+
+</details>
+
+<details>
+<summary><b>📡 Signals I'm broadcasting</b></summary>
+
+<br/>
+
+- 🔭 Currently working on **Project Name**
+- 🌱 Currently learning **Rust & System Design**
+- 👯 Looking to collaborate on **Open Source**
+- 💬 Ask me about **JavaScript, Python, APIs**
+- ⚡ Fun fact: **I debug with `console.log` and I'm not ashamed**
+
+</details>
+
+<details>
+<summary><b>📊 Telemetry (GitHub stats)</b></summary>
+
+<br/>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=synthwave&hide_border=true&bg_color=0a0e1a" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=synthwave&hide_border=true&bg_color=0a0e1a" alt="languages" />
+
+<img src="https://streak-stats.demolab.com?user=USERNAME&theme=synthwave&hide_border=true&background=0a0e1a" alt="streak" />
 
 </div>
 
----
+</details>
 
-## 📈 Contribution Graph
+<details>
+<summary><b>🔐 Top secret (don't open)</b></summary>
 
-<div align="center">
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="activity graph" />
+```text
+ ┌──────────────────────────────────────────┐
+ │  ACCESS GRANTED  ✔                        │
+ │                                          │
+ │  Secret #1: I name my variables “temp”,  │
+ │             then never rename them.      │
+ │  Secret #2: It works. I don't know why.  │
+ │                                          │
+ │  Thanks for being curious 🕵️             │
+ └──────────────────────────────────────────┘
+```
 
-</div>
+</details>
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!-- الثعبان بيحتاج GitHub Action (ملف snake.yml المرفق) وبعد أول تشغيل هيظهر -->
-<img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" alt="snake animation" width="100%" />
-
-</div>
-
----
-
-## 📌 Featured Projects
+<br/>
 
 <div align="center">
 
-<a href="https://github.com/USERNAME/REPO1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO1&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="project 1" />
-</a>
-<a href="https://github.com/USERNAME/REPO2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO2&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="project 2" />
-</a>
-
-<a href="https://github.com/USERNAME/REPO3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO3&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="project 3" />
-</a>
-<a href="https://github.com/USERNAME/REPO4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO4&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="project 4" />
-</a>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://twitter.com/USERNAME"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
-
-<br/><br/>
-
-⭐ **Thanks for stopping by!** ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.svg" width="100%" alt="footer" />
 
 </div>
