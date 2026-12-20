@@ -15,7 +15,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/mohannad-reda-dev/"><img src="https://img.shields.io/badge/LINKEDIN-00F5FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-<a href="[https://twitter.com/USERNAME](https://x.com/Mohannad_Reda12)"><img src="https://img.shields.io/badge/X-A855F7?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://x.com/Mohannad_Reda12"><img src="https://img.shields.io/badge/X-A855F7?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/TELEGRAM-FF3D9A?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://codeforces.com/profile/E-Mohannad"><img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 <a href="mailto:mohannadreda123@gmail.com"><img src="https://img.shields.io/badge/EMAIL-13FF5C?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
